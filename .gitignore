@@ -1,0 +1,18 @@
+#python
+__pycache__/
+*.py[cod]
+*.pyo
+#vitual Environment
+venv/
+env/
+.venv/
+#django
+*.log
+staticfiles/
+
+#Environment Variable
+.env
+#IDE
+.vscode/
+#mysql Database
+*.sql*.sql.gz
